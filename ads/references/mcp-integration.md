@@ -94,6 +94,37 @@ No dedicated MCP server available as of April 2026. Use:
 - Apple Ads dashboard exports
 - Apple Ads API (custom integration)
 
+### Multi-Platform: Supermetrics
+
+**Docs:** https://supermetrics.com
+**Type:** Commercial multi-platform data connector (from EUR 29/month)
+
+Supermetrics connects 150+ ad platforms to reporting destinations (Google Sheets, Looker Studio, BigQuery, Excel). Unlike per-platform MCP servers, it provides a unified export layer — especially useful for TikTok, Microsoft, and Apple Ads where no native MCP server exists.
+
+**Team connection link format:**
+```
+https://addon.supermetrics.com/team/connect/{connector}
+```
+
+**Ad platform connectors:**
+
+| Platform | Connector slug |
+|----------|---------------|
+| Google Ads | `gawa` |
+| Meta Ads | `facebook-ads` |
+| LinkedIn Ads | `linkedin-ads` |
+| TikTok Ads | `tiktok-ads` |
+| Microsoft Ads | `bing-ads` |
+| Apple Ads | `apple-search-ads` |
+
+**Workflow with claude-ads:**
+1. Set up Supermetrics connectors for your ad platforms via the team connection link
+2. Route data to Google Sheets or export as CSV (last 30 days recommended)
+3. Provide the exported data when claude-ads prompts for account data
+4. claude-ads processes the structured export the same as any manual data source
+
+This is particularly useful for platforms without dedicated MCP servers (TikTok, Microsoft, Apple Ads).
+
 ## Hybrid Workflow
 
 The recommended approach combines MCP live data with claude-ads structured analysis:

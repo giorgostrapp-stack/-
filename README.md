@@ -299,6 +299,7 @@ For direct API access without manual exports, pair Claude Ads with MCP servers. 
 - **Google Ads**: [mcp-google-ads](https://github.com/cohnen/mcp-google-ads): 29 GAQL tools for live API access
 - **Meta Ads**: [Adspirer MCP](https://www.adspirer.com) or use included `scripts/fetch_meta_ads.py`
 - **LinkedIn Ads**: [GrowthSpree MCP](https://www.growthspreeofficial.com) or [Adzviser MCP](https://adzviser.com)
+- **All platforms**: [Supermetrics](https://supermetrics.com): unified connector for 150+ platforms including TikTok, Microsoft, and Apple Ads (connect via `https://addon.supermetrics.com/team/connect/{connector}`)
 
 <p align="center">
   <img src="assets/diagrams/10-mcp-integration.svg" alt="MCP Integration" width="100%">

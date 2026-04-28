@@ -345,6 +345,7 @@ irm https://raw.githubusercontent.com/AgriciDaniel/claude-ads/main/uninstall.ps1
 ## Related Projects
 
 - [Claude SEO](https://github.com/AgriciDaniel/claude-seo); Comprehensive SEO analysis skill for Claude Code
+- [Awesome Claude Design](https://github.com/VoltAgent/awesome-claude-design); 68 ready-to-use DESIGN.md templates for Claude Design — brand-consistent design systems for ad creatives, landing pages, and UI kits
 
 ## License
 
